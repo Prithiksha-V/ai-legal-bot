@@ -1,0 +1,87 @@
+Law Knowledge Base
+•	Identity Theft — IT Act Sec 66C
+→ Fraudulent use of identity online
+→ Punishment: Up to 3 years + ₹1 lakh fine 
+•	Online Fraud — IT Act Sec 66D
+→ Cheating using digital means
+→ Punishment: Up to 3 years + ₹1 lakh fine 
+•	Privacy Violation — IT Act Sec 66E
+→ Sharing private images without consent
+→ Punishment: Up to 3 years + ₹2 lakh fine 
+•	Cyber Harassment — IPC Sec 509
+→ Insulting modesty
+→ Punishment: Up to 3 years imprisonment 
+•	Criminal Intimidation — IPC Sec 503
+→ Threatening harm
+→ Punishment: Up to 2 years imprisonment 
+•	Sexual Harassment — IPC Sec 354A
+→ Unwanted sexual behavior
+→ Punishment: Up to 3 years imprisonment 
+•	Stalking — IPC Sec 354D
+→ Repeated following/contact
+→ Punishment: 3–5 years imprisonment 
+Situation Mapping
+•	fake account / impersonation → Identity Theft 
+•	scam / money cheated → Online Fraud 
+•	private photos leaked → Privacy Violation 
+•	threat / blackmail → Criminal Intimidation 
+•	abusive messages → Cyber Harassment 
+•	workplace harassment → Sexual Harassment 
+•	following repeatedly → Stalking 
+Action & Guidance (Expanded)
+Identity Theft
+•	Take screenshots of fake account 
+•	Report account immediately 
+•	Change passwords 
+•	Enable 2-factor authentication 
+•	Inform friends/contacts 
+•	File complaint on cybercrime portal 
+Online Fraud
+•	Contact bank immediately 
+•	Block card/account 
+•	Save transaction details 
+•	Take screenshots 
+•	File cyber complaint 
+•	Report to local police 
+Privacy Violation
+•	Save proof (images, links) 
+•	Report content to platform 
+•	Request content removal 
+•	Avoid sharing further 
+•	File legal complaint 
+Cyber Harassment
+•	Do not respond to attacker 
+•	Block and report account 
+•	Save messages as evidence 
+•	Inform trusted person 
+•	File complaint 
+Sexual Harassment
+•	Report to internal complaints committee 
+•	Collect proof (messages, emails) 
+•	Approach police if needed 
+•	Seek legal help 
+•	Inform trusted person 
+Criminal Intimidation
+•	Save threatening messages 
+•	Avoid responding 
+•	Inform someone you trust 
+•	File FIR 
+•	Contact police immediately 
+Stalking
+•	Block person 
+•	Change privacy settings 
+•	Document incidents 
+•	Avoid sharing location 
+•	Report to police 
+Emotional Support Messages (Expanded)
+•	You are not alone. This situation can be handled legally. 
+•	It is okay to feel scared or confused. Help is available. 
+•	Your safety and privacy are important. 
+•	You have the right to take action and protect yourself. 
+•	Stay calm and take things step by step. 
+•	Collecting evidence is a strong first step. 
+•	You deserve to feel safe and respected. 
+•	Support systems are available when you are ready. 
+•	Taking action now can prevent further harm. 
+•	You are doing the right thing by seeking help. 
+
